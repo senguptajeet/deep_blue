@@ -1,0 +1,17 @@
+# Virtual Environment
+venv/
+.venv/
+
+# Python Bytecode & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+
+# PyInstaller & Inno Setup Build Artifacts
+build/
+dist/
+installer_output/
+*.spec
+
+# Runtime Logs
+logs/*.log

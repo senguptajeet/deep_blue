@@ -1,0 +1,15 @@
+======================================================================
+DEEP BLUE — HARDWARE COMPATIBILITY REPORT
+Generated: 2026-12-07 00:23:30
+======================================================================
+
+| Metric | Detected Value | Availability | Source |
+|---|---|---|---|
+| CPU Model | Intel(R) Core(TM) i3-3240 CPU @ 3.40GHz | Available | WMI + psutil |
+| CPU Temperature | 75°C (CPU Package) | Available | LibreHardwareMonitor |
+| CPU Frequency | 3.40 GHz | Available | psutil |
+| CPU Power | 6.3 W | Available | LibreHardwareMonitor |
+| RAM Usage | 6.02 / 11.89 GB (50.6%) | Available | psutil |
+| RAM Speed | 1600 MT/s | Available | WMI |
+| GPU Temperature | N/A | Unavailable | Intel(R) HD Graphics |
+======================================================================
